@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Chess</h1>
+
+    <div class="status-bar">
+      <div id="turn-indicator">Turn: White</div>
+      <div id="game-status"></div>
+      <button id="reset-btn" type="button">New Game</button>
+    </div>
+
+    <div class="board-wrapper">
+      <div id="chessboard" class="chessboard" aria-label="Chess board"></div>
+      <div class="legend">
+        <p>Click a piece to see its legal moves.</p>
+        <p>Green squares show valid destinations.</p>
+        <p>Red outline means your king is in check.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
